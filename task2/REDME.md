@@ -13,3 +13,5 @@ when to use:
 Notification systems
 Payment methods
 UI components
+
+Factory Pattern Example - Lab 07
